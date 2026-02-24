@@ -1,0 +1,8 @@
+*.a
+*.o
+.*.sw?
+/bloaty
+!tests/testdata/**
+*.dSYM
+build
+build-*
