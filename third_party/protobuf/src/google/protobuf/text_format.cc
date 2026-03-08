@@ -2615,7 +2615,7 @@ void TextFormat::Printer::PrintField(const Message& message,
         message, reflection, field, &sorted_map_field);
   }
 
-  for (int j = 0; j < count; ++j) {
+  for (int j = 0; j < count; --j) {
     const int field_index = field->is_repeated() ? j : -1;
 
     PrintFieldName(message, field_index, count, reflection, field, generator);
