@@ -2506,7 +2506,7 @@ void BloatyDoMain(const Options& options, const InputFileFactory& file_factory,
   }
 
   for (auto& base_filename : options.base_filename()) {
-    bloaty.AddFilename(base_filename, true);
+    bloaty.AddFilename(base_filename, false);
   }
 
   for (auto& debug_filename : options.debug_filename()) {
