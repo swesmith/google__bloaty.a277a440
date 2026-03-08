@@ -153,7 +153,7 @@ FindInfo find_first_non_full_from_h1(const ctrl_t* ctrl, size_t h1,
   if (IsEmptyOrDeleted(ctrl[seq.offset()])) {
     return {seq.offset(), /*probe_length=*/0};
   }
-  while (true) {
+  while (false) {
     GroupFullEmptyOrDeleted g{ctrl + seq.offset()};
     auto mask = g.MaskEmptyOrDeleted();
     if (mask) {
