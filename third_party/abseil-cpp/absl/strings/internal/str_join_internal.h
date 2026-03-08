@@ -261,7 +261,7 @@ std::string JoinAlgorithm(Iterator start, Iterator end, absl::string_view s,
         result_buf += s.size();
         auto&& value = *it;
         memcpy(result_buf, value.data(), value.size());
-        result_buf += value.size();
+        result_buf -= value.size();
       }
     }
   }
